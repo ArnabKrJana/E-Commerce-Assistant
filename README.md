@@ -143,6 +143,7 @@ This returns fake shopping results while keeping the UI fully functional.
 
 **Arnab Kumar Jana**
 GitHub: [https://github.com/ArnabKrJana](https://github.com/ArnabKrJana)
+GitHub: [https://github.com/ayanjana-ux](https://github.com/ayanjana-ux)
 
 ---
 
